@@ -5,6 +5,7 @@ public class Main {
         int x = 100;
         int y = 100;
         int z = 100;
+        int a = 100;
         int sum = y + z;
         System.out.println(sum);
         System.out.println(x + y);
